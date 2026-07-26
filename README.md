@@ -10,6 +10,11 @@ Walmart retail dataset as a stand-in for a real service-parts demand feed,
 see **Assumptions & limitations** below for exactly which parts of the
 pipeline are real data vs. modeled assumptions.
 
+---
+
+### AI Assistance Disclaimer
+*This repository was designed, refactored, and documented with the assistance of an agentic AI coding assistant (Google DeepMind's Antigravity).*
+
 ## Pipeline stages
 
 The pipeline runs five stages in sequence (`src/pipeline.py` orchestrates
