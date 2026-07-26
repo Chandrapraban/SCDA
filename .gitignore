@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+data/clean/*
+m5-forecasting-accuracy/
+m5-forecasting-accuracy.zip
+output/*.db
+output/tableau/*.csv
+.DS_Store
+.ipynb_checkpoints/
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+!output/.gitkeep
