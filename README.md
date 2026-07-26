@@ -1,5 +1,8 @@
 # Service Parts Inventory & Demand Analytics Pipeline
 
+> [!NOTE]
+> **Disclaimer: This project represents my own understanding and implementation of Supply Chain Management (SCM) concepts, while utilizing agentic AI tools (Google DeepMind's Antigravity) to assist with coding, refactoring, and documentation.**
+
 An end-to-end Python pipeline that turns raw retail sales data into
 service-parts-style inventory policy: intermittent demand forecasting,
 ABC-XYZ segmentation, and safety stock / reorder point / EOQ calculations,
@@ -9,11 +12,6 @@ It intentionally uses the [M5 Forecasting Accuracy](https://www.kaggle.com/compe
 Walmart retail dataset as a stand-in for a real service-parts demand feed,
 see **Assumptions & limitations** below for exactly which parts of the
 pipeline are real data vs. modeled assumptions.
-
----
-
-### AI Assistance Disclaimer
-*This repository was designed, refactored, and documented with the assistance of an agentic AI coding assistant (Google DeepMind's Antigravity).*
 
 ## Pipeline stages
 
